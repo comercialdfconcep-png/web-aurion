@@ -9,7 +9,6 @@ import Sectors from './components/Sectors';
 import Method from './components/Method';
 import WhyAurion from './components/WhyAurion';
 import NewsMarket from './components/NewsMarket';
-import Gallery from './components/Gallery';
 import MainOffer from './components/MainOffer';
 import Footer from './components/Footer';
 
@@ -27,7 +26,6 @@ export default function HomePage() {
         <KeyMetrics />
         <TrustBar />
         <NewsMarket />
-        <Gallery />
         <MainOffer />
       </main>
       <Footer />
