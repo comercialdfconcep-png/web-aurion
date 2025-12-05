@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import emailjs from 'emailjs-com';
 
 export default function MainOffer() {
   const { t } = useTranslation();
@@ -17,11 +18,29 @@ export default function MainOffer() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsSubmitting(true);
+    setSubmitStatus('idle');
+
     try {
-      await new Promise(resolve => setTimeout(resolve, 1000));
+      // Enviar email usando EmailJS
+      await emailjs.send(
+        'service_onj0rbm', // Service ID
+        'template_eq1vvpk', // Template ID
+        {
+          nombre: formData.nombre,
+          empresa: formData.empresa,
+          cargo: formData.cargo,
+          email: formData.email,
+          telefono: formData.telefono,
+          provincia: formData.provincia,
+          poblacion: formData.poblacion
+        },
+        'wAIcJxfV6HFxjNouK' // Public Key
+      );
+
       setSubmitStatus('success');
       setFormData({ provincia: '', poblacion: '', empresa: '', nombre: '', cargo: '', email: '', telefono: '' });
-    } catch {
+    } catch (error) {
+      console.error('Error al enviar el formulario:', error);
       setSubmitStatus('error');
     } finally {
       setIsSubmitting(false);
