@@ -74,27 +74,27 @@ export default {
     subtitulo: 'Solutions adapted to the specific needs of each industrial sector',
     manufacturera: {
       titulo: 'Manufacturing Industry',
-      descripcion: 'Solutions for production plants with high energy consumption'
+      descripcion: 'Manufacturing processes, welding, heat treatments, compressed air, warehouse climate control'
     },
-    agroalimentario: {
+    agroalimentaria: {
       titulo: 'Agri-food',
-      descripcion: 'Energy for food processing, preservation and distribution'
+      descripcion: 'Food processing, preservation, drying, refrigeration, CIP cleaning systems'
     },
-    logistico: {
-      titulo: 'Logistics',
-      descripcion: 'Distribution centers and warehouses with high energy demand'
+    quimica: {
+      titulo: 'Chemical',
+      descripcion: 'Reaction processes, distillation, drying, temperature control, water treatment'
     },
-    retail: {
-      titulo: 'Retail',
-      descripcion: 'Shopping centers and distribution chains'
+    bebidas: {
+      titulo: 'Beverage Industry',
+      descripcion: 'Industrial refrigeration, pasteurization, CIP/SIP, bottling and packaging'
     },
-    hotelero: {
-      titulo: 'Hospitality',
-      descripcion: 'Hotel complexes and tourist resorts'
+    caucho: {
+      titulo: 'Rubber Industry',
+      descripcion: 'Vulcanization, mold heating, compressed air, curing systems'
     },
-    oficinas: {
-      titulo: 'Office Buildings',
-      descripcion: 'Energy efficiency for corporate buildings'
+    textil: {
+      titulo: 'Textile Industry',
+      descripcion: 'Thermal processes for dyeing, drying and finishing, industrial steam, warehouse climate control'
     }
   },
 
@@ -235,7 +235,7 @@ export default {
     financiacion: 'Financing & Grants',
     estudioGratuito: 'Free Assessment',
     manufacturera: 'Manufacturing Industry',
-    agroalimentario: 'Agri-food',
+    agroalimentaria: 'Agri-food',
     casosExito: 'Success Cases',
     referencias: 'References',
     sobreAurion: 'About AURION',

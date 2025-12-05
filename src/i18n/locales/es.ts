@@ -74,27 +74,27 @@ export default {
     subtitulo: 'Soluciones adaptadas a las necesidades específicas de cada sector industrial',
     manufacturera: {
       titulo: 'Industria Manufacturera',
-      descripcion: 'Soluciones para plantas de producción con altos consumos energéticos'
+      descripcion: 'Procesos de fabricación, soldadura, tratamientos térmicos, aire comprimido, climatización de naves'
     },
-    agroalimentario: {
-      titulo: 'Agroalimentario',
-      descripcion: 'Energía para procesado, conservación y distribución alimentaria'
+    agroalimentaria: {
+      titulo: 'Agroalimentaria',
+      descripcion: 'Procesado de alimentos, conservación, secado, refrigeración, sistemas de limpieza CIP'
     },
-    logistico: {
-      titulo: 'Logístico',
-      descripcion: 'Centros de distribución y almacenes con alta demanda energética'
+    quimica: {
+      titulo: 'Química',
+      descripcion: 'Procesos de reacción, destilación, secado, control de temperatura, tratamiento de aguas'
     },
-    retail: {
-      titulo: 'Retail',
-      descripcion: 'Centros comerciales y cadenas de distribución'
+    bebidas: {
+      titulo: 'Industria de Bebidas',
+      descripcion: 'Refrigeración industrial, pasteurización, CIP/SIP, embotellado y envasado'
     },
-    hotelero: {
-      titulo: 'Hotelero',
-      descripcion: 'Complejos hoteleros y resorts turísticos'
+    caucho: {
+      titulo: 'Industria del Caucho',
+      descripcion: 'Vulcanización, calentamiento de moldes, aire comprimido, sistemas de curado'
     },
-    oficinas: {
-      titulo: 'Edificios de Oficinas',
-      descripcion: 'Eficiencia energética para edificios corporativos'
+    textil: {
+      titulo: 'Industria Textil',
+      descripcion: 'Procesos térmicos para tintado, secado y acabados, vapor industrial, climatización de naves'
     }
   },
 
@@ -235,7 +235,7 @@ export default {
     financiacion: 'Financiación y ayudas',
     estudioGratuito: 'Estudio gratuito',
     manufacturera: 'Industria manufacturera',
-    agroalimentario: 'Agroalimentario',
+    agroalimentaria: 'Agroalimentaria',
     casosExito: 'Casos de éxito',
     referencias: 'Referencias',
     sobreAurion: 'Sobre AURION',
