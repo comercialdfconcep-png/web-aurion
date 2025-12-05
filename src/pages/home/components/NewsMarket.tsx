@@ -3,10 +3,10 @@ import { useTranslation } from 'react-i18next';
 
 export default function NewsMarket() {
   const { t } = useTranslation();
-  const [activeFilter, setActiveFilter] = useState('all');
+  const [activeFilter, setActiveFilter] = useState('portada');
 
   const filters = [
-    { key: 'all', label: 'Todos' },
+    { key: 'portada', label: 'Portada' },
     { key: 'regulacion-ue', label: 'Regulación UE' },
     { key: 'regulacion-es', label: 'Regulación España' },
     { key: 'eficiencia', label: 'Eficiencia/Ahorro' },
@@ -45,6 +45,55 @@ export default function NewsMarket() {
   ];
 
   const news = [
+    // Noticias destacadas para portada (featured: true)
+    {
+      title: 'Nuevas subvenciones para biomasa industrial: hasta 5M€ por proyecto',
+      source: 'IDAE',
+      date: '1 Dic 2024',
+      category: 'Ayudas/Subvenciones',
+      categoryKey: 'ayudas',
+      summary: 'El IDAE lanza una línea de ayudas directas para instalaciones de biomasa en industrias, cubriendo hasta el 40% de la inversión',
+      image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400&h=250&fit=crop',
+      link: 'https://www.idae.es',
+      featured: true,
+      priority: 1
+    },
+    {
+      title: 'La UE endurece obligaciones de descarbonización para industrias',
+      source: 'Comisión Europea',
+      date: '28 Nov 2024',
+      category: 'Regulación UE',
+      categoryKey: 'regulacion-ue',
+      summary: 'Nueva directiva obliga a industrias de alto consumo a reducir emisiones un 55% para 2030. La biomasa se posiciona como solución clave',
+      image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=250&fit=crop',
+      link: 'https://ec.europa.eu/commission/presscorner/detail/es/ip_24_1965',
+      featured: true,
+      priority: 2
+    },
+    {
+      title: 'Incentivos fiscales para instalaciones de biomasa térmica en industria',
+      source: 'BOE',
+      date: '25 Nov 2024',
+      category: 'Regulación España',
+      categoryKey: 'regulacion-es',
+      summary: 'Real Decreto establece deducciones fiscales del 30% para inversiones en sistemas de biomasa que sustituyan combustibles fósiles',
+      image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=250&fit=crop',
+      link: 'https://www.boe.es',
+      featured: true,
+      priority: 3
+    },
+    // Otras noticias relevantes
+    {
+      title: 'Ayudas Next Generation para calderas de biomasa industriales',
+      source: 'MITECO',
+      date: '20 Nov 2024',
+      category: 'Ayudas/Subvenciones',
+      categoryKey: 'ayudas',
+      summary: 'Ampliación del programa de fondos europeos para sustitución de calderas fósiles por biomasa en el sector industrial',
+      image: 'https://images.unsplash.com/photo-1581094794329-c8112a89af12?w=400&h=250&fit=crop',
+      link: 'https://www.miteco.gob.es/es/prensa/ultimas-noticias.html',
+      featured: false
+    },
     {
       title: 'Nueva directiva europea sobre eficiencia energética en edificios',
       source: 'Comisión Europea',
@@ -53,17 +102,19 @@ export default function NewsMarket() {
       categoryKey: 'regulacion-ue',
       summary: 'La UE establece nuevos objetivos de reducción del consumo energético del 11.7% para 2030',
       image: 'https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&h=250&fit=crop',
-      link: 'https://ec.europa.eu/commission/presscorner/detail/es/ip_24_1965'
+      link: 'https://ec.europa.eu/commission/presscorner/detail/es/ip_24_1965',
+      featured: false
     },
     {
-      title: 'Actualización del PNIEC: nuevas ayudas para autoconsumo industrial',
+      title: 'España aprueba Plan de Impulso a la Biomasa Térmica 2024-2030',
       source: 'MITECO',
-      date: '12 Nov 2024',
-      category: 'Ayudas/Subvenciones',
-      categoryKey: 'ayudas',
-      summary: 'El gobierno amplía las ayudas para instalaciones de autoconsumo en el sector industrial',
-      image: 'https://images.unsplash.com/photo-1509391366360-2e959784a276?w=400&h=250&fit=crop',
-      link: 'https://www.miteco.gob.es/es/prensa/ultimas-noticias.html'
+      date: '14 Nov 2024',
+      category: 'Regulación España',
+      categoryKey: 'regulacion-es',
+      summary: 'El plan contempla medidas para multiplicar por 3 la potencia instalada de biomasa en industrias españolas',
+      image: 'https://images.unsplash.com/photo-1473186578172-c141e6798cf4?w=400&h=250&fit=crop',
+      link: 'https://www.miteco.gob.es',
+      featured: false
     },
     {
       title: 'Precios de la energía: tendencias para el primer trimestre 2025',
@@ -73,12 +124,35 @@ export default function NewsMarket() {
       categoryKey: 'precios',
       summary: 'Análisis de las proyecciones de precios energéticos para los próximos meses',
       image: 'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=400&h=250&fit=crop',
-      link: 'https://www.omie.es/es/market-results'
+      link: 'https://www.omie.es/es/market-results',
+      featured: false
+    },
+    {
+      title: 'Certificaciones de biomasa sostenible: nuevos requisitos UE',
+      source: 'Comisión Europea',
+      date: '8 Nov 2024',
+      category: 'Regulación UE',
+      categoryKey: 'regulacion-ue',
+      summary: 'Actualización de los criterios de sostenibilidad para biomasa industrial en el marco de la directiva RED III',
+      image: 'https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=400&h=250&fit=crop',
+      link: 'https://ec.europa.eu',
+      featured: false
+    },
+    {
+      title: 'Convocatoria extraordinaria: ayudas para auditorías energéticas',
+      source: 'IDAE',
+      date: '5 Nov 2024',
+      category: 'Ayudas/Subvenciones',
+      categoryKey: 'ayudas',
+      summary: 'Subvención del 70% para auditorías que evalúen viabilidad de sistemas de biomasa en industrias',
+      image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=400&h=250&fit=crop',
+      link: 'https://www.idae.es',
+      featured: false
     }
   ];
 
-  const filteredNews = activeFilter === 'all' 
-    ? news 
+  const filteredNews = activeFilter === 'portada'
+    ? news.filter(article => article.featured).sort((a, b) => (a.priority || 999) - (b.priority || 999))
     : news.filter(article => article.categoryKey === activeFilter);
 
   return (
