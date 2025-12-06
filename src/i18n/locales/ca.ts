@@ -74,27 +74,27 @@ export default {
     subtitulo: 'Solucions adaptades a les necessitats específiques de cada sector industrial',
     manufacturera: {
       titulo: 'Indústria Manufacturera',
-      descripcion: 'Solucions per a plantes de producció amb alts consums energètics'
+      descripcion: 'Processos de fabricació, soldadura, tractaments tèrmics, aire comprimit, climatització de naus'
     },
-    agroalimentario: {
-      titulo: 'Agroalimentari',
-      descripcion: 'Energia per a processat, conservació i distribució alimentària'
+    agroalimentaria: {
+      titulo: 'Agroalimentària',
+      descripcion: 'Processat d\'aliments, conservació, assecat, refrigeració, sistemes de neteja CIP'
     },
-    logistico: {
-      titulo: 'Logístic',
-      descripcion: 'Centres de distribució i magatzems amb alta demanda energètica'
+    quimica: {
+      titulo: 'Química',
+      descripcion: 'Processos de reacció, destil·lació, assecat, control de temperatura, tractament d\'aigües'
     },
-    retail: {
-      titulo: 'Retail',
-      descripcion: 'Centres comercials i cadenes de distribució'
+    bebidas: {
+      titulo: 'Indústria de Begudes',
+      descripcion: 'Refrigeració industrial, pasteurització, CIP/SIP, embotellat i envasament'
     },
-    hotelero: {
-      titulo: 'Hoteler',
-      descripcion: 'Complexos hotelers i resorts turístics'
+    caucho: {
+      titulo: 'Indústria del Cautxú',
+      descripcion: 'Vulcanització, calfament de motlles, aire comprimit, sistemes de curat'
     },
-    oficinas: {
-      titulo: 'Edificis d\'Oficines',
-      descripcion: 'Eficiència energètica per a edificis corporatius'
+    textil: {
+      titulo: 'Indústria Tèxtil',
+      descripcion: 'Processos tèrmics per a tenyit, assecat i acabats, vapor industrial, climatització de naus'
     }
   },
 
@@ -235,7 +235,7 @@ export default {
     financiacion: 'Finançament i ajuts',
     estudioGratuito: 'Estudi gratuït',
     manufacturera: 'Indústria manufacturera',
-    agroalimentario: 'Agroalimentari',
+    agroalimentaria: 'Agroalimentària',
     casosExito: 'Casos d\'èxit',
     referencias: 'Referències',
     sobreAurion: 'Sobre AURION',

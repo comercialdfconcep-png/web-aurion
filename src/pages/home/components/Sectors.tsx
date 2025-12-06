@@ -8,37 +8,37 @@ export default function Sectors() {
       titleKey: 'sectors.manufacturera.titulo',
       descriptionKey: 'sectors.manufacturera.descripcion',
       icon: 'ri-tools-line',
-      image: 'https://readdy.ai/api/search-image?query=Modern%20manufacturing%20industrial%20facility%20with%20automated%20production%20lines%2C%20welding%20stations%2C%20thermal%20treatment%20equipment%20and%20renewable%20energy%20systems%2C%20professional%20industrial%20photography%20with%20clean%20simple%20background&width=400&height=300&seq=sector-manufacturing&orientation=landscape'
+      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=300&fit=crop'
     },
     {
-      titleKey: 'sectors.agroalimentario.titulo',
-      descriptionKey: 'sectors.agroalimentario.descripcion',
+      titleKey: 'sectors.agroalimentaria.titulo',
+      descriptionKey: 'sectors.agroalimentaria.descripcion',
       icon: 'ri-plant-line',
-      image: 'https://readdy.ai/api/search-image?query=Modern%20food%20processing%20industrial%20facility%20with%20large%20scale%20food%20production%20equipment%2C%20stainless%20steel%20processing%20lines%2C%20refrigeration%20systems%20and%20renewable%20energy%20integration%2C%20professional%20industrial%20photography%20with%20clean%20simple%20background&width=400&height=300&seq=sector-agrofood&orientation=landscape'
+      image: 'https://images.unsplash.com/photo-1595855759920-86582396756a?w=400&h=300&fit=crop'
     },
     {
-      titleKey: 'sectors.logistico.titulo',
-      descriptionKey: 'sectors.logistico.descripcion',
-      icon: 'ri-truck-line',
-      image: 'https://readdy.ai/api/search-image?query=Large%20logistics%20warehouse%20with%20extensive%20solar%20panel%20array%20on%20roof%2C%20modern%20distribution%20center%20with%20renewable%20energy%2C%20industrial%20building%20with%20photovoltaic%20system%2C%20professional%20aerial%20perspective%20photography&width=400&height=300&seq=sector-logistics&orientation=landscape'
+      titleKey: 'sectors.quimica.titulo',
+      descriptionKey: 'sectors.quimica.descripcion',
+      icon: 'ri-flask-line',
+      image: 'https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=400&h=300&fit=crop'
     },
     {
-      titleKey: 'sectors.retail.titulo',
-      descriptionKey: 'sectors.retail.descripcion',
-      icon: 'ri-store-2-line',
-      image: 'https://readdy.ai/api/search-image?query=Modern%20shopping%20center%20with%20solar%20panels%20on%20rooftop%2C%20retail%20commercial%20building%20with%20photovoltaic%20installation%2C%20contemporary%20architecture%20with%20sustainable%20energy%2C%20professional%20commercial%20photography&width=400&height=300&seq=sector-retail&orientation=landscape'
+      titleKey: 'sectors.bebidas.titulo',
+      descriptionKey: 'sectors.bebidas.descripcion',
+      icon: 'ri-goblet-line',
+      image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&h=300&fit=crop'
     },
     {
-      titleKey: 'sectors.hotelero.titulo',
-      descriptionKey: 'sectors.hotelero.descripcion',
-      icon: 'ri-hotel-line',
-      image: 'https://readdy.ai/api/search-image?query=Luxury%20hotel%20building%20with%20integrated%20solar%20panels%2C%20modern%20hospitality%20architecture%20with%20renewable%20energy%20system%2C%20elegant%20resort%20with%20photovoltaic%20installation%2C%20professional%20architectural%20photography&width=400&height=300&seq=sector-hotel&orientation=landscape'
+      titleKey: 'sectors.caucho.titulo',
+      descriptionKey: 'sectors.caucho.descripcion',
+      icon: 'ri-recycle-line',
+      image: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=300&fit=crop'
     },
     {
-      titleKey: 'sectors.oficinas.titulo',
-      descriptionKey: 'sectors.oficinas.descripcion',
-      icon: 'ri-building-2-line',
-      image: 'https://readdy.ai/api/search-image?query=Modern%20office%20building%20with%20solar%20panels%20and%20energy%20efficient%20design%2C%20contemporary%20corporate%20headquarters%20with%20green%20technology%2C%20sustainable%20business%20architecture%2C%20professional%20commercial%20photography&width=400&height=300&seq=sector-offices&orientation=landscape'
+      titleKey: 'sectors.textil.titulo',
+      descriptionKey: 'sectors.textil.descripcion',
+      icon: 'ri-shirt-line',
+      image: 'https://images.unsplash.com/photo-1558769132-cb1aea8f7c5b?w=400&h=300&fit=crop'
     }
   ];
 

@@ -74,27 +74,27 @@ export default {
     subtitulo: 'Industria-sektore bakoitzaren behar espezifikoetara egokitutako soluzioak',
     manufacturera: {
       titulo: 'Manufaktura-industria',
-      descripcion: 'Energia-kontsumo handiko produkzio-plantentarako soluzioak'
+      descripcion: 'Fabrikazio-prozesuak, soldadura, tratamendu termikoak, aire konprimitua, nabe-klimatizazioa'
     },
-    agroalimentario: {
+    agroalimentaria: {
       titulo: 'Nekazaritza-elikadura',
-      descripcion: 'Elikagaien prozesatu, kontserbatu eta banaketarako energia'
+      descripcion: 'Elikagaien prozesatzea, kontserbazioa, lehorketa, hozketa, CIP garbiketa-sistemak'
     },
-    logistico: {
-      titulo: 'Logistikoa',
-      descripcion: 'Energia-eskari handiko banaketa-zentroak eta biltegiak'
+    quimica: {
+      titulo: 'Kimikoa',
+      descripcion: 'Erreakzio-prozesuak, destilazioa, lehorketa, tenperatura-kontrola, uren tratamendua'
     },
-    retail: {
-      titulo: 'Retail',
-      descripcion: 'Merkataritza-guneak eta banaketa-kateak'
+    bebidas: {
+      titulo: 'Edari-industria',
+      descripcion: 'Hozte industriala, pasteurizazioa, CIP/SIP, botilaketan eta ontziratzea'
     },
-    hotelero: {
-      titulo: 'Ostalaritza',
-      descripcion: 'Hotel-konplexuak eta turismo-resort-ak'
+    caucho: {
+      titulo: 'Kautxu-industria',
+      descripcion: 'Bulkanizazioa, molde-beroketa, aire konprimitua, sendotze-sistemak'
     },
-    oficinas: {
-      titulo: 'Bulego-eraikinak',
-      descripcion: 'Eraikin korporatiboetarako efizientzia energetikoa'
+    textil: {
+      titulo: 'Testu-industria',
+      descripcion: 'Tindatzeko, lehortze eta akaberetarako prozesu termikoak, lurrun industriala, nabe-klimatizazioa'
     }
   },
 
@@ -235,7 +235,7 @@ export default {
     financiacion: 'Finantzaketa eta laguntzak',
     estudioGratuito: 'Doako azterketa',
     manufacturera: 'Manufaktura-industria',
-    agroalimentario: 'Nekazaritza-elikadura',
+    agroalimentaria: 'Nekazaritza-elikadura',
     casosExito: 'Arrakasta-kasuak',
     referencias: 'Erreferentziak',
     sobreAurion: 'AURION-i buruz',
