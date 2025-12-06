@@ -62,12 +62,14 @@ export default function Method() {
                 <div className={`flex-1 ${index % 2 === 0 ? 'lg:text-right' : 'lg:text-left'}`}>
                   <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-100 relative">
                     <div className="relative z-10">
-                      <div className={`inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-2xl mb-4 ${index % 2 === 0 ? 'lg:ml-auto' : ''}`}>
-                        <i className={`${step.icon} text-2xl text-teal-600`}></i>
+                      <div className={`flex items-center gap-4 mb-3 ${index % 2 === 0 ? 'lg:justify-end' : ''}`}>
+                        <div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-2xl flex-shrink-0">
+                          <i className={`${step.icon} text-2xl text-teal-600`}></i>
+                        </div>
+                        <h3 className="text-2xl font-bold text-gray-900">
+                          {t(step.titleKey)}
+                        </h3>
                       </div>
-                      <h3 className="text-2xl font-bold text-gray-900 mb-3">
-                        {t(step.titleKey)}
-                      </h3>
                       <p className="text-gray-600 leading-relaxed">
                         {t(step.descriptionKey)}
                       </p>
