@@ -8,13 +8,13 @@ export default function Sectors() {
       titleKey: 'sectors.manufacturera.titulo',
       descriptionKey: 'sectors.manufacturera.descripcion',
       icon: 'ri-tools-line',
-      image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=300&fit=crop'
+      image: '/sectors/manufacturera.jpg'
     },
     {
       titleKey: 'sectors.agroalimentaria.titulo',
       descriptionKey: 'sectors.agroalimentaria.descripcion',
       icon: 'ri-plant-line',
-      image: 'https://images.unsplash.com/photo-1595855759920-86582396756a?w=400&h=300&fit=crop'
+      image: '/sectors/agroalimentaria.webp'
     },
     {
       titleKey: 'sectors.quimica.titulo',
@@ -26,19 +26,19 @@ export default function Sectors() {
       titleKey: 'sectors.bebidas.titulo',
       descriptionKey: 'sectors.bebidas.descripcion',
       icon: 'ri-goblet-line',
-      image: 'https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&h=300&fit=crop'
+      image: '/sectors/bebidas.webp'
     },
     {
       titleKey: 'sectors.caucho.titulo',
       descriptionKey: 'sectors.caucho.descripcion',
       icon: 'ri-recycle-line',
-      image: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=300&fit=crop'
+      image: '/sectors/caucho.jpg'
     },
     {
       titleKey: 'sectors.textil.titulo',
       descriptionKey: 'sectors.textil.descripcion',
       icon: 'ri-shirt-line',
-      image: 'https://images.unsplash.com/photo-1558769132-cb1aea8f7c5b?w=400&h=300&fit=crop'
+      image: '/sectors/textil.jpg'
     }
   ];
 
