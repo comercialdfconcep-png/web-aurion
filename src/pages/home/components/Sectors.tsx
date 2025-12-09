@@ -32,13 +32,13 @@ export default function Sectors() {
       titleKey: 'sectors.caucho.titulo',
       descriptionKey: 'sectors.caucho.descripcion',
       icon: 'ri-recycle-line',
-      image: 'https://images.unsplash.com/photo-1590874103328-eac38a683ce7?w=400&h=300&fit=crop'
+      image: 'https://images.unsplash.com/photo-WHPOFFzY9gU?w=400&h=300&fit=crop'
     },
     {
       titleKey: 'sectors.textil.titulo',
       descriptionKey: 'sectors.textil.descripcion',
       icon: 'ri-shirt-line',
-      image: 'https://images.unsplash.com/photo-1558769132-cb1aea8f7c5b?w=400&h=300&fit=crop'
+      image: 'https://images.unsplash.com/photo-RuLSD0wZ2B4?w=400&h=300&fit=crop'
     }
   ];
 
