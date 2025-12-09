@@ -8,7 +8,7 @@ export default function Hero() {
       id="hero" 
       className="relative min-h-screen flex items-center bg-cover bg-center"
       style={{
-        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://readdy.ai/api/search-image?query=Large%20industrial%20manufacturing%20facility%20with%20extensive%20solar%20panel%20installation%20on%20rooftops%2C%20clear%20blue%20sky%2C%20realistic%20industrial%20architecture%2C%20modern%20factory%20complex%20with%20renewable%20energy%20infrastructure%2C%20professional%20industrial%20photography%2C%20wide%20aerial%20perspective%20showing%20scale%20and%20solar%20integration%2C%20clean%20industrial%20environment&width=1920&height=1080&seq=hero-industrial-solar&orientation=landscape')`
+        backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('/hero-bg.png')`
       }}
     >
       <div className="container mx-auto px-4">
