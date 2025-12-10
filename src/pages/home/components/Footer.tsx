@@ -22,8 +22,7 @@ export default function Footer() {
       <div className="container mx-auto px-4 py-16">
         <div className="grid lg:grid-cols-6 gap-8">
           <div className="lg:col-span-2">
-            <img src="https://static.readdy.ai/image/d2dacb92e0221beafae8fac9226481ac/5086d91de1caebf58e4a66cae0029c78.png" alt="AURION" className="h-52 w-auto mb-4 brightness-0 invert" />
-            <p className="text-gray-300 mb-6 leading-relaxed">{t('footer.descripcion')}</p>
+            <img src="https://static.readdy.ai/image/d2dacb92e0221beafae8fac9226481ac/5086d91de1caebf58e4a66cae0029c78.png" alt="AURION" className="h-52 w-auto mb-6 brightness-0 invert" />
             <div className="space-y-3">
               {contactInfo.map((contact, index) => (
                 <a key={index} href={contact.link} className="flex items-center space-x-3 text-gray-300 hover:text-white transition-colors duration-200">
