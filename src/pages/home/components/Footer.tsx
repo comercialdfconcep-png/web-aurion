@@ -14,7 +14,7 @@ export default function Footer() {
   const contactInfo = [
     { icon: 'ri-mail-line', text: 'info@aurion.es', link: 'mailto:info@aurion.es' },
     { icon: 'ri-phone-line', text: '+34 900 000 000', link: 'tel:+34900000000' },
-    { icon: 'ri-map-pin-line', text: 'Madrid, España', link: '#' }
+    { icon: 'ri-map-pin-line', text: 'P.º de la Castellana, 130, Plantas 9 y 10, Chamartín, 28046 Madrid, Spain', link: '#' }
   ];
 
   return (
