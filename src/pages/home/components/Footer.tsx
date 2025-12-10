@@ -12,7 +12,7 @@ export default function Footer() {
   };
 
   const contactInfo = [
-    { icon: 'ri-mail-line', text: 'info@aurion.es', link: 'mailto:info@aurion.es' },
+    { icon: 'ri-mail-line', text: 'info@aurionenergy.es', link: 'mailto:info@aurionenergy.es' },
     { icon: 'ri-phone-line', text: '+34 900 000 000', link: 'tel:+34900000000' },
     { icon: 'ri-map-pin-line', text: 'Madrid, España', link: '#' }
   ];
