@@ -74,11 +74,11 @@ export default function Footer() {
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-6">
-              <p className="text-gray-400 text-sm">© {currentYear} AURION. {t('footer.derechos')}</p>
+              <p className="text-gray-400 text-sm">© 2025 AURION ENERGY S.L. {t('footer.derechos')}</p>
               <div className="flex space-x-4">
-                <a href="#" className="text-gray-400 hover:text-white text-sm">{t('footer.privacidad')}</a>
-                <a href="#" className="text-gray-400 hover:text-white text-sm">{t('footer.terminos')}</a>
-                <a href="#" className="text-gray-400 hover:text-white text-sm">{t('footer.cookies')}</a>
+                <a href="/privacidad" className="text-gray-400 hover:text-white text-sm">{t('footer.privacidad')}</a>
+                <a href="/terminos" className="text-gray-400 hover:text-white text-sm">{t('footer.terminos')}</a>
+                <a href="/cookies" className="text-gray-400 hover:text-white text-sm">{t('footer.cookies')}</a>
               </div>
             </div>
             <div className="flex items-center space-x-4">

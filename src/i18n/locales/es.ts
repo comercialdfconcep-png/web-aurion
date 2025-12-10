@@ -251,5 +251,21 @@ export default {
     terminos: 'Términos de uso',
     cookies: 'Cookies',
     siguenos: 'Síguenos:'
+  },
+
+  // Legal Pages
+  legal: {
+    privacidad: {
+      titulo: 'Política de Privacidad',
+      contenido: 'Esta página contendrá la política de privacidad de AURION ENERGY S.L. Información sobre el tratamiento de datos personales, derechos de los usuarios y medidas de seguridad.'
+    },
+    terminos: {
+      titulo: 'Términos de Uso',
+      contenido: 'Esta página contendrá los términos y condiciones de uso del sitio web de AURION ENERGY S.L. Normas de utilización, derechos y obligaciones de los usuarios.'
+    },
+    cookies: {
+      titulo: 'Política de Cookies',
+      contenido: 'Esta página contendrá la política de cookies de AURION ENERGY S.L. Información sobre el uso de cookies, tipos de cookies utilizadas y cómo gestionarlas.'
+    }
   }
 };

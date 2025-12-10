@@ -251,5 +251,21 @@ export default {
     terminos: 'Erabilera-baldintzak',
     cookies: 'Cookieak',
     siguenos: 'Jarraitu:'
+  },
+
+  // Legal Pages
+  legal: {
+    privacidad: {
+      titulo: 'Pribatutasun-politika',
+      contenido: 'Orri honek AURION ENERGY S.L.-ren pribatutasun-politika izango du. Datu pertsonalen tratamenduari, erabiltzaileen eskubideei eta segurtasun-neurriei buruzko informazioa.'
+    },
+    terminos: {
+      titulo: 'Erabilera-baldintzak',
+      contenido: 'Orri honek AURION ENERGY S.L.-ren webgunearen erabilera-baldintza eta -baldintzak izango ditu. Erabilera-arauak, erabiltzaileen eskubideak eta betebeharrak.'
+    },
+    cookies: {
+      titulo: 'Cookie-politika',
+      contenido: 'Orri honek AURION ENERGY S.L.-ren cookie-politika izango du. Cookieen erabilerari, erabilitako cookie motei eta haiek nola kudeatu buruzko informazioa.'
+    }
   }
 };
